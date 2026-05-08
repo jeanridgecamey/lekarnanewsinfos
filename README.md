@@ -1,1 +1,1 @@
-# lekarnanewsinfos
+# lekarmanewsinfos
