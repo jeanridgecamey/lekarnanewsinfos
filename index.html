@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Karma News Infos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-slide"></div>
+    <div class="bg-slide"></div>
+    <div class="bg-slide"></div>
+    <div class="bg-slide"></div>
+    <div class="bg-overlay"></div>
+
+    <header>
+        <nav>
+            <div class="container-parent">
+                <img src="logo.png" alt="Le Karma News Infos">
+                <h1 id="logo">Le Karma News Infos</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#categories">Catégories</a></li>
+                <li><a href="#latest">Dernières nouvelles</a></li>
+                <li><a href="#local-news">Locales</a></li>
+                <li><a href="#international-news">Internationales</a></li>
+                <li><a href="#faits-divers">Faits Divers</a></li>
+                <li><a href="#personnalite">Personnalité</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </nav>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Rechercher un article...">
+            <button id="translateBtn">EN/FR</button>
+            <button id="darkModeBtn">🌙</button>
+        </div>
+    </header>
+
+    <div class="tagline-section">
+        <p class="brand-label">Le Karma News Infos</p>
+        <h2 class="slogan">L'info <span id="typed-tagline"></span></h2>
+    </div>
+
+    <main>
+
+        <section id="text-transition">
+            <h2>Le saviez-vous ?</h2>
+            <div class="text-transition-box">
+                <p id="transition-text"></p>
+            </div>
+        </section>
+
+        <section id="counters">
+            <h2>Le Karma en chiffres</h2>
+            <div class="counter-grid">
+                <div class="counter-card">
+                    <span class="counter-num" data-target="100" data-suffix="%">0%</span>
+                    <p>Info vérifiée</p>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-num" data-target="50" data-suffix="+">0+</span>
+                    <p>Articles publiés</p>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-num" data-target="10" data-suffix="+">0+</span>
+                    <p>Rubriques couvertes</p>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-num" data-target="24" data-suffix="h/7">0h/7</span>
+                    <p>En ligne</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="articles">
+            <h2>Articles populaires</h2>
+            <div class="news-container">
+                <article class="news-card">
+                    <h3>Technologie 2026</h3>
+                    <p>Les innovations IA transforment le monde digital.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Sport International</h3>
+                    <p>La qualification de l'equipe Haitienne pour la prochaine coupe du monde apres plus de 50 ans.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Économie</h3>
+                    <p>L'impact de la guerre de l'Iran et les Etats-unis, a causer la fermeture du detroit de Urmuz.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="categories">
+            <h2>Catégories</h2>
+            <div class="categories">
+                <span>Technologie</span>
+                <span>Sport</span>
+                <span>Politique</span>
+                <span>Business</span>
+            </div>
+        </section>
+
+        <section id="images">
+            <h2>Galerie photos</h2>
+            <div class="img-slider">
+                <button class="slider-btn" id="prevBtn">&lt;</button>
+                <div class="slider-track" id="sliderTrack">
+                    <img src="ariana.png"    alt="Ariana"  class="slide-img">
+                    <img src="grenadiers.jpg"     alt="Haiti"   class="slide-img">
+                    <img src="ai.JPG"        alt="AI"      class="slide-img">
+                    <img src="nature.jpg"     alt="Urmuz"   class="slide-img">
+                    <img src="flaman.jpg"   alt="St Marc" class="slide-img">
+                    <img src="citadele.jpg"     alt="Morne"   class="slide-img">
+                    <img src="fedeelin.JPEG" alt="Fedelin" class="slide-img">
+                </div>
+                <button class="slider-btn" id="nextBtn">&gt;</button>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <section id="latest">
+            <h2>Dernières nouvelles</h2>
+            <div class="news-card">
+                <p>Mise à jour en temps réel des événements mondiaux.</p>
+            </div>
+        </section>
+
+        <section id="local-news">
+            <h2>Actualités Locales</h2>
+            <div class="news-container">
+                <article class="news-card">
+                    <h3>Développement communautaire</h3>
+                    <p>La tiktokeuse Haitienne, Arianna est sacree championne du grand concours intercontinental, House Of Challence organise au Togo.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Infrastructure</h3>
+                    <p>A cause de la saison pluvieuse, le trocon reli Hinche et le Cap-haitien est impraticable surtout au niveau de Morne Grand-Gilles.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="international-news">
+            <h2>Actualités Internationales</h2>
+            <div class="news-container">
+                <article class="news-card">
+                    <h3>Sommet mondial</h3>
+                    <p>Les dirigeants discutent des enjeux climatiques et économiques.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Innovation technologique</h3>
+                    <p>De nouvelles avancées en intelligence artificielle sont annoncées.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="faits-divers">
+            <h2>Faits Divers</h2>
+            <div class="news-container">
+                <article class="news-card">
+                    <h3>Événement insolite</h3>
+                    <p>Une découverte surprenante attire l'attention des médias.</p>
+                </article>
+                <article class="news-card">
+                    <h3>Sécurité publique</h3>
+                    <p>La tension au niveau de Bas-Artibonite apres les multaples attaques du gangs Saviens (Gran Grif).</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="personnalite">
+            <h2>Personnalité du Jour</h2>
+            <div class="news-card">
+                <h3>Fedelin Charlestin</h3>
+                <p>Fedelin Charlestin est une personne profondément dévouée, reconnue pour son sens du travail, sa discipline et son engagement envers les autres.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Le Karma News Infos</p><br>
+        <h4>Contacts</h4>
+        <h4>Tel: +509 3117-4537</h4>
+        <h4>lekarmanewsinfos@gmail.com</h4>
+        <h4>4, rue Chavannes Prol. PV.HT</h4>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+    new Typed('#typed-tagline', {
+        strings: ['juste, au bon moment.','rapide, fiable.','haïtienne, pour le monde.','locale. Internationale.'],
+        typeSpeed: 100, backSpeed: 15, backDelay: 2000, loop: true
+    });
+    </script>
+    <script src="script.js"></script>
+
+</body>
+</html>
